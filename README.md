@@ -14,6 +14,22 @@ A simple **command-line based Student Management System** developed using **Pyth
 - 🔐 Menu-driven interface (runs in terminal)
 
 ---
+## 🖼️ Project Screenshots
+
+Here’s a preview of the Student Management System in action:
+
+### 📌 1. Menu Interface
+![Screenshot 1](https://github.com/samiksha29-patil/student-management-python-mysql/blob/main/screenshot%201.jpeg?raw=true)
+
+### 📌 2. Add Student Entry
+![Screenshot 2](https://github.com/samiksha29-patil/student-management-python-mysql/blob/main/screenshot%202.jpeg?raw=true)
+
+### 📌 3. View All Students
+![Screenshot 3](https://github.com/samiksha29-patil/student-management-python-mysql/blob/main/screenshot%203.jpeg?raw=true)
+
+### 📌 4. Delete Student Entry
+![Screenshot 4](https://github.com/samiksha29-patil/student-management-python-mysql/blob/main/screenshot%204.jpeg?raw=true)
+
 
 ## 🛠️ Tech Stack
 

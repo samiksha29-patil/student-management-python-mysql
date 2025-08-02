@@ -30,6 +30,12 @@ Here’s a preview of the Student Management System in action:
 ### 📌 4. Delete Student Entry
 ![Screenshot 4](https://github.com/samiksha29-patil/student-management-python-mysql/blob/main/screenshot%204.jpeg?raw=true)
 
+### 📌 5. Update Student Marks
+![Screenshot 5](https://github.com/samiksha29-patil/student-management-python-mysql/blob/main/screenshot%205.jpeg?raw=true)
+
+### 📌 6. Exit Application
+![Screenshot 6](https://github.com/samiksha29-patil/student-management-python-mysql/blob/main/screenshot%206.jpeg?raw=true)
+
 
 ## 🛠️ Tech Stack
 
